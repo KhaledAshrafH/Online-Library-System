@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="Online Library System cover" width="100%" />
+<img src="assets/Online-Library-System-cover-rounded.png" alt="Online Library System cover" width="100%" />
 
 # Online Library System
 
